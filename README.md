@@ -1,26 +1,20 @@
-## Brandon Dyer
+# Hi, I'm Brandon 👋
 
-Hi, I'm Brandon (he/him). I build lots of things here on my GitHub. I'm a professional software engineer with a passion for systems, frontend, and graphics programming.
+I'm a Rust engineer at Disney in Boulder, CO. I created and lead the Rust UI
+framework behind the Disney+ app on TV boxes and game consoles. The whole interface
+runs as WebAssembly on low-end, performance-constrained devices like set-top
+boxes and Fire TV, so I spend a lot of time making things fast.
 
-I work at Disney as a Software Engineer working on their streaming platform in Rust.
+**What I work on**
+- UI frameworks: reactive signals, layout engines, JSX-style view macros
+- Rust + WebAssembly, FFI, and async across worker boundaries
+- Performance profiling on real hardware (Tracy is my tool of choice)
+- Recently, AI-assisted development with Claude
 
-I'm a huge fan of Rust and am working towards making it my primary language, both on the frontend and backend. I love SCRUM and Agile development, I speak Epseranto, and I use the Dvorak keyboard layout.
+**Open source**
+- [bevy_wasm](https://github.com/bakcxoj/bevy_wasm): mod Bevy games with WebAssembly, on native and in the browser
+- [My crates on crates.io](https://crates.io/users/bakcxoj)
 
-Longmont Colorado 🇺🇸 US
+**Also tinkering with:** Tokio, Axum, WGPU, Leptos, Bevy
 
-<!--
-**BrandonDyer64/BrandonDyer64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=BrandonDyer64&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+[LinkedIn](https://www.linkedin.com/in/brandon-dyer-775012103/)
